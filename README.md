@@ -1,4 +1,4 @@
-# Sales & Revenue Analysis Dashboard
+# Sales & Revenue Analysis Dashboard project
 
 ## Project Overview
 This project analyzes sales and revenue data using Microsoft Power BI.
