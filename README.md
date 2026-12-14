@@ -49,7 +49,7 @@ Findings are based on the actual dashboard analysis.
 4. Explore the dashboard using slicers.
 
 ## Author
-Your Name
+Shamini Govindharaj
 
 ## Project Type
 Data Analytics Internship Project
